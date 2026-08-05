@@ -1,0 +1,221 @@
+.hacienda-vista{
+width:100%;
+height:100%;
+padding:8px;
+animation:entradaHacienda .35s ease;
+}
+
+
+@keyframes entradaHacienda{
+
+from{
+opacity:0;
+transform:translateX(20px);
+}
+
+to{
+opacity:1;
+transform:translateX(0);
+}
+
+}
+
+
+
+/* TITULO: BOTON REGRESAR */
+
+.hacienda-top{
+margin-bottom:18px;
+}
+
+
+.btn-regresar{
+display:flex;
+align-items:center;
+gap:6px;
+border:none;
+background:#ffffff;
+padding:7px 14px;
+border-radius:12px;
+font-family:"Inter",sans-serif;
+font-size:12px;
+font-weight:600;
+color:#666;
+cursor:pointer;
+box-shadow:
+0 4px 12px rgba(0,0,0,.08),
+inset 0 1px 2px rgba(255,255,255,.8);
+transition:.25s ease;
+}
+
+
+.btn-regresar i{
+font-size:13px;
+}
+
+
+.btn-regresar:hover{
+transform:translateX(-3px);
+background:#fafafa;
+color:var(--tema);
+}
+
+
+
+/* TITULO: CABECERA SUCURSALES */
+
+.sucursal-header{
+display:flex;
+align-items:center;
+gap:16px;
+margin-bottom:22px;
+}
+
+
+.sucursal-icono img{
+width:75px;
+height:75px;
+object-fit:contain;
+filter:grayscale(100%);
+image-rendering:auto;
+}
+
+
+.sucursal-titulo{
+display:flex;
+flex-direction:column;
+}
+
+
+.sucursal-titulo h2{
+font-size:22px;
+font-weight:700;
+color:#333;
+letter-spacing:-.4px;
+font-family:"Inter",sans-serif;
+}
+
+
+.sucursal-titulo p{
+margin-top:4px;
+font-size:12px;
+font-weight:500;
+color:#999;
+font-family:"Inter",sans-serif;
+}
+
+
+
+/* TITULO: LISTA HACIENDAS */
+
+.lista-haciendas{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:12px;
+margin-top:10px;
+}
+
+
+
+/* TITULO: TARJETAS */
+
+.hacienda-card{
+height:115px;
+background:#ffffff;
+border-radius:18px;
+padding:13px;
+cursor:pointer;
+box-shadow:
+0 5px 15px rgba(0,0,0,.08),
+inset 0 1px 2px rgba(255,255,255,.9);
+transition:.25s ease;
+}
+
+
+.hacienda-card:hover{
+transform:translateY(-3px) scale(1.01);
+box-shadow:
+0 12px 25px rgba(0,0,0,.12);
+}
+
+
+
+/* TITULO: CABECERA TARJETA */
+
+.hacienda-card-header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:16px;
+}
+
+
+.hacienda-card-header span{
+font-family:"Inter",sans-serif;
+font-size:13px;
+font-weight:700;
+color:#444;
+letter-spacing:-.2px;
+}
+
+
+.hacienda-card-header i{
+font-size:14px;
+color:#aaa;
+transition:.25s ease;
+}
+
+
+.hacienda-card:hover .hacienda-card-header i{
+color:var(--tema);
+transform:translateX(3px);
+}
+
+
+
+/* TITULO: DATOS */
+
+.hacienda-datos{
+display:flex;
+justify-content:space-between;
+gap:8px;
+}
+
+
+.hacienda-datos div{
+display:flex;
+flex-direction:column;
+gap:3px;
+}
+
+
+.hacienda-datos label{
+font-size:9px;
+font-weight:500;
+color:#999;
+font-family:"Inter",sans-serif;
+}
+
+
+.hacienda-datos strong{
+font-size:11px;
+font-weight:700;
+color:#555;
+font-family:"Inter",sans-serif;
+}
+
+
+
+/* TITULO: RESPONSIVE */
+
+@media(max-width:700px){
+
+.lista-haciendas{
+grid-template-columns:1fr;
+}
+
+.hacienda-card{
+height:105px;
+}
+
+}

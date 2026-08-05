@@ -1,0 +1,571 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+:root{
+--text:#1d1d1f;
+}
+/* TITULO PRINCIPAL */
+.flujo-titulo{
+margin-bottom:6px;
+}
+.flujo-titulo h2{
+margin:0;
+font-size:14px;
+font-weight:600;
+color:#878787;
+font-family:"Inter",sans-serif;
+letter-spacing:-.2px;
+-webkit-font-smoothing:antialiased;
+}
+/* PANEL UTILIDAD */
+.flujo-panel{
+width:100%;
+background:#fffdfd;
+border-radius:18px;
+padding:14px 18px;
+animation:entradaFlujo .35s ease;
+}
+@keyframes entradaFlujo{
+from{
+opacity:0;
+transform:translateX(20px);
+}
+to{
+opacity:1;
+transform:translateX(0);
+}
+}
+/* BARRA UTILIDAD */
+.barra-utilidad{
+height:20px;
+width:100%;
+display:flex;
+overflow:hidden;
+position:relative;
+border-radius:5px;
+background:#e5e5e7;
+box-shadow:inset 0 1px 3px rgba(0,0,0,.12);
+}
+.barra-utilidad div{
+height:100%;
+position:absolute;
+left:0;
+top:0;
+transition:.6s ease;
+}
+.barra-ingreso{
+z-index:1;
+background:linear-gradient(180deg,#457e30 0%,#55b837 100%);
+}
+.barra-gasto{
+z-index:2;
+background:linear-gradient(180deg,#ff7773 0%,#e8413c 100%);
+}
+.barra-utilidad-real{
+z-index:3;
+background:linear-gradient(180deg,#ffe27a 0%,#e6b400 100%);
+}
+/* DATOS UTILIDAD */
+.datos-utilidad{
+display:flex;
+justify-content:space-between;
+margin-top:10px;
+}
+.dato{
+display:flex;
+flex-direction:column;
+gap:3px;
+}
+.dato span{
+font-size:11px;
+font-weight:500;
+color:#777;
+font-family:"Inter",sans-serif;
+letter-spacing:-.2px;
+-webkit-font-smoothing:antialiased;
+}
+.dato strong{
+display:flex;
+align-items:center;
+gap:6px;
+font-size:13px;
+font-weight:600;
+color:#333;
+font-family:"Inter",sans-serif;
+letter-spacing:-.2px;
+-webkit-font-smoothing:antialiased;
+}
+/* INDICADORES */
+.indicador{
+width:7px;
+height:7px;
+border-radius:50%;
+display:inline-block;
+}
+.indicador.verde{
+background:#55b837;
+}
+.indicador.rojo{
+background:#e8413c;
+}
+.indicador.amarillo{
+background:#e6b400;
+}
+/* EMPRESAS */
+.empresas-titulo{
+margin-top:14px;
+}
+.empresas-panel{
+width:100%;
+background:#fffdfd;
+border-radius:18px;
+padding:14px 18px;
+}
+/* CABECERA EMPRESA */
+.empresa-header{
+display:flex;
+justify-content:space-between;
+align-items:flex-start;
+gap:14px;
+margin-bottom:12px;
+}
+.empresa-nombre{
+position:relative;
+overflow:hidden;
+}
+.empresa-nombre h3{
+height:22px;
+line-height:22px;
+margin:0;
+}
+.empresa-nombre h3{
+margin:0;
+font-size:14px;
+font-weight:600;
+color:#555;
+font-family:"Inter",sans-serif;
+letter-spacing:-.2px;
+-webkit-font-smoothing:antialiased;
+}
+/* TRANSICION TITULO */
+.titulo-salida{
+animation:tituloSalida .25s ease forwards;
+}
+.titulo-entrada{
+animation:tituloEntrada .35s ease forwards;
+}
+@keyframes tituloSalida{
+from{
+transform:translateY(0);
+opacity:1;
+}
+to{
+transform:translateY(100%);
+opacity:0;
+}
+}
+@keyframes tituloEntrada{
+from{
+transform:translateY(-100%);
+opacity:0;
+}
+to{
+transform:translateY(0);
+opacity:1;
+}
+}
+.empresa-nombre span{
+font-size:11px;
+font-weight:500;
+color:#999;
+font-family:"Inter",sans-serif;
+letter-spacing:-.2px;
+-webkit-font-smoothing:antialiased;
+}
+/* BOTON CAMBIO EMPRESA */
+.cambiar-empresa{
+display:flex;
+align-items:center;
+gap:6px;
+padding:6px 10px;
+border-radius:10px;
+cursor:pointer;
+transition:.25s ease;
+font-size:11px;
+font-weight:600;
+color:#3a8df3;
+font-family:"Inter",sans-serif;
+letter-spacing:-.2px;
+-webkit-font-smoothing:antialiased;
+user-select:none;
+}
+.cambiar-empresa i{
+font-size:13px;
+transition:.25s ease;
+}
+.cambiar-empresa:hover{
+background:#f3f3f3;
+color:#3a8df3;
+}
+.cambiar-empresa:hover i{
+transform:rotate(180deg);
+}
+/* AREA GRAFICO */
+.grafico-semanal{
+height:220px;
+width:100%;
+position:relative;
+margin-top:18px;
+background:repeating-linear-gradient(to bottom,transparent 0,transparent 34px,#eeeeee 35px);
+border-radius:12px;
+overflow:hidden;
+}
+/* FONDO MESES */
+.fondo-meses{
+position:absolute;
+left:45px;
+right:10px;
+top:0;
+bottom:0;
+z-index:6;
+pointer-events:none;
+}
+.bloque-mes{
+position:absolute;
+transition:.5s ease;
+}
+.mes-positivo{
+background:rgba(133,255,80,.183);
+}
+.mes-negativo{
+background:rgba(255,80,80,.2);
+}
+/* EJE VERTICAL */
+.eje-vertical{
+position:absolute;
+left:0;
+top:0;
+height:100%;
+width:40px;
+display:flex;
+flex-direction:column;
+justify-content:space-between;
+align-items:flex-end;
+padding-right:6px;
+font-size:9px;
+color:#888;
+font-family:"Inter",sans-serif;
+letter-spacing:-.2px;
+-webkit-font-smoothing:antialiased;
+z-index:8;
+}
+/* LINEA BASE */
+.linea-base{
+position:absolute;
+left:45px;
+right:10px;
+top:50%;
+height:1px;
+background:#a9a9a9;
+z-index:4;
+}
+/* ZONA BARRAS */
+.zona-barras{
+position:absolute;
+left:45px;
+right:10px;
+top:0;
+bottom:0;
+display:flex;
+z-index:5;
+}
+.barra-contenedor{
+height:100%;
+flex:1;
+position:relative;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+/* BARRA POSITIVA */
+.barra-semana{
+width:10px;
+background:linear-gradient(180deg,#90b13c 0%,#457e30 100%);
+border-radius:2px;
+position:absolute;
+bottom:50%;
+transition:height .55s cubic-bezier(.22,1,.36,1);
+}
+/* BARRA NEGATIVA */
+.barra-semana.negativa{
+background:linear-gradient(180deg,#ff7773 0%,#e8413c 100%);
+top:50%;
+bottom:auto;
+transition:height .55s cubic-bezier(.22,1,.36,1);
+}
+/* ETIQUETA SEMANA */
+.etiqueta-semana{
+position:absolute;
+bottom:8px;
+font-size:8px;
+color:#777;
+font-family:"Inter",sans-serif;
+letter-spacing:-.2px;
+-webkit-font-smoothing:antialiased;
+}
+/* TOOLTIP */
+.tooltip-utilidad{
+position:absolute;
+top:8px;
+transform:translateX(-50%);
+background:#fff;
+padding:4px 8px;
+border-radius:8px;
+font-size:10px;
+font-weight:600;
+color:#555;
+font-family:"Inter",sans-serif;
+letter-spacing:-.2px;
+-webkit-font-smoothing:antialiased;
+opacity:0;
+pointer-events:none;
+z-index:20;
+box-shadow:0 4px 12px rgba(0,0,0,.12);
+transition:.2s ease;
+}
+.barra-contenedor:hover .tooltip-utilidad{
+opacity:1;
+}
+/* MESES SUPERIORES */
+.meses-grafico{
+position:absolute;
+left:45px;
+right:10px;
+top:0;
+height:100%;
+z-index:10;
+pointer-events:none;
+}
+.mes-grafico{
+position:absolute;
+top:0;
+transform:translateX(-50%);
+font-size:9px;
+font-weight:500;
+color:#b0b0b0;
+font-family:"Inter",sans-serif;
+letter-spacing:-.2px;
+-webkit-font-smoothing:antialiased;
+white-space:nowrap;
+}
+/* SEPARADORES */
+.separador-mes{
+position:absolute;
+top:20px;
+bottom:0;
+width:1px;
+background:#dddddd;
+z-index:11;
+}
+/* TITULO: CONTENEDOR SUCURSALES */
+.sucursales-panel{
+width:100%;
+height:72px;
+margin-top:14px;
+background:#fffdfd;
+border-radius:22px;
+display:flex;
+align-items:center;
+padding:10px 14px;
+gap:12px;
+cursor:pointer;
+box-shadow:
+0 8px 20px rgba(0,0,0,.05),
+inset 0 1px 1px rgba(255,255,255,.8);
+transition:
+transform .35s cubic-bezier(.22,1,.36,1),
+box-shadow .35s ease,
+background .35s ease;
+position:relative;
+overflow:hidden;
+}
+
+
+.sucursales-panel:hover{
+transform:translateY(-1px);
+background:#ffffff;
+box-shadow:
+0 8px 18px rgba(0,0,0,.08),
+inset 0 1px 2px rgba(255,255,255,.9);
+}
+
+
+.sucursales-panel:active{
+transform:scale(.97);
+}
+
+
+.sucursales-imagen{
+width:48px;
+height:48px;
+border-radius:16px;
+overflow:hidden;
+flex-shrink:0;
+}
+
+
+.sucursales-imagen img{
+width:100%;
+height:100%;
+object-fit:cover;
+filter:grayscale(100%);
+transition:.35s ease;
+}
+
+
+.sucursales-panel:hover .sucursales-imagen img{
+transform:scale(1.08);
+}
+
+
+.sucursales-info{
+display:flex;
+flex-direction:column;
+}
+
+
+.sucursales-info h3{
+font-size:14px;
+font-weight:600;
+color:#555;
+letter-spacing:-.2px;
+}
+
+
+.sucursales-detalle{
+margin-left:auto;
+font-size:11px;
+font-weight:500;
+color:#999;
+white-space:nowrap;
+}
+
+
+.sucursales-arrow{
+width:9px;
+height:9px;
+border-top:2px solid #aaa;
+border-right:2px solid #aaa;
+transform:rotate(45deg);
+margin-left:8px;
+transition:.35s ease;
+}
+
+
+.sucursales-panel:hover .sucursales-arrow{
+transform:rotate(45deg) translate(4px,-4px);
+border-color:#555;
+}
+
+/* TITULO: IMAGEN SUCURSALES */
+.sucursales-imagen{
+width:55px;
+height:55px;
+border-radius:16px;
+overflow:hidden;
+background:#f3f3f3;
+display:flex;
+align-items:center;
+justify-content:center;
+flex-shrink:0;
+}
+
+.sucursales-imagen img{
+width:100%;
+height:100%;
+object-fit:cover;
+image-rendering:auto;
+filter:grayscale(100%) contrast(1.05);
+-webkit-font-smoothing:antialiased;
+}
+
+/* TITULO: TEXTO SUCURSALES */
+.sucursales-info{
+display:flex;
+flex-direction:column;
+justify-content:center;
+}
+
+.sucursales-info h3{
+margin:0;
+font-size:14px;
+font-weight:600;
+color:#959393;
+font-family:"Inter",sans-serif;
+letter-spacing:-.2px;
+-webkit-font-smoothing:antialiased;
+}
+
+.sucursales-info span{
+margin-top:4px;
+font-size:11px;
+font-weight:500;
+color:#999;
+font-family:"Inter",sans-serif;
+letter-spacing:-.2px;
+-webkit-font-smoothing:antialiased;
+}
+
+.sucursales-arrow{
+width:10px;
+height:10px;
+border-top:2px solid #b0b0b0;
+border-right:2px solid #b0b0b0;
+transform:rotate(45deg);
+margin-left:auto;
+margin-right:4px;
+transition:.25s ease;
+}
+
+.sucursales-panel:hover .sucursales-arrow{
+transform:rotate(45deg) translate(3px,-3px);
+border-color:#555;
+}
+.sucursales-detalle{
+margin-left:auto;
+font-size:14px;
+font-weight:500;
+color:#999;
+font-family:"Inter",sans-serif;
+letter-spacing:-.2px;
+white-space:nowrap;
+}
+
+.sucursales-arrow{
+width:9px;
+height:9px;
+border-top:2px solid #b0b0b0;
+border-right:2px solid #b0b0b0;
+transform:rotate(45deg);
+margin-left:8px;
+transition:.25s ease;
+}
+
+.sucursales-panel:hover .sucursales-arrow{
+transform:rotate(45deg) translate(3px,-3px);
+border-color:#555;
+}
+
+/* RESPONSIVE */
+@media(max-width:480px){
+.flujo-panel{
+padding:14px;
+}
+.empresas-panel{
+padding:14px;
+}
+.cambiar-empresa{
+padding:5px 8px;
+}
+.grafico-semanal{
+height:210px;
+}
+}

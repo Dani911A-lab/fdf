@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Dashboard</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="flujo.css">
+</head>
+<body>
+<div class="principal">
+<div class="panel">
+
+<div class="temas">
+<div class="tema azul" data-tema="azul"></div>
+<div class="tema verde" data-tema="verde"></div>
+<div class="tema naranja" data-tema="naranja"></div>
+<div class="tema rojo" data-tema="rojo"></div>
+</div>
+
+<div class="perfil">
+<img src="img/user.png" alt="Usuario">
+<div class="perfil-info">
+<h2>Administrador</h2>
+<p>Invitado</p>
+</div>
+</div>
+
+<div class="buscar">
+<i class="bi bi-search buscar-icono"></i>
+<input type="text" placeholder="Buscar">
+</div>
+
+<nav class="menu">
+
+<a href="#" class="menu-item" data-modulo="">
+<i class="bi bi-pie-chart-fill"></i>
+<span>Dash Global</span>
+</a>
+
+<a href="#" class="menu-item" data-modulo="">
+<i class="bi bi-bar-chart-line-fill"></i>
+<span>Producción</span>
+</a>
+
+<a href="#" class="menu-item" data-modulo="">
+<i class="bi bi-receipt-cutoff"></i>
+<span>Liquidaciones</span>
+</a>
+
+<a href="#" class="menu-item" data-modulo="">
+<i class="bi bi-cash-coin"></i>
+<span>Ingresos</span>
+</a>
+
+<a href="#" class="menu-item" data-modulo="">
+<i class="bi bi-wallet2"></i>
+<span>Gastos</span>
+</a>
+
+<a href="#" class="menu-item" data-modulo="flujo">
+<i class="bi bi-graph-up-arrow"></i>
+<span>Flujo Contable</span>
+</a>
+
+<a href="#" class="menu-item" data-modulo="">
+<i class="bi bi-bank"></i>
+<span>Bancos</span>
+</a>
+
+</nav>
+
+</div>
+
+<div class="contenido" id="contenido">
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
